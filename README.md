@@ -1,4 +1,4 @@
-## Hello!
+## Hey There 👋🏿!
 My name is Christopher Pierre! I am a audio developer centered in Philadelphia with experience in the juce framework utilizing C++ and Cmake. I also have knowledge of python, and machine learning fudumentals
 
 You can find me currently finshing up my `Wolfsat` project which is a audio plugin saturator inspired by Tyler the Creator!
